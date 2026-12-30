@@ -1,0 +1,20 @@
+{
+  "name": "YEDİ BAŞAK TEKSTİL · Fabrika Yönetimi",
+  "short_name": "Yedi Başak",
+  "description": "Personel, devam, izin, üretim, fazla mesai ve İSG takibi için mobil fabrika yönetim uygulaması.",
+  "lang": "tr-TR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f4",
+  "theme_color": "#0b2e1f",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
